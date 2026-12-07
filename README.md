@@ -13,11 +13,11 @@
 - [`agent-cockpit`](https://github.com/cathyzhang0905/agent-cockpit) — Claude Code 智能体的主动监督层：要求先计划再执行，暴露关键决策点，让智能体的思考和执行过程更可见。
 
 ### 个人信息操作系统
-- [`wechat-radar`](https://github.com/cathyzhang0905/wechat-radar) — AI 公众号智能日报，从几十个公众号里筛出每天值得读的几篇文章。
-- [`wechat-article-reader`](https://github.com/cathyzhang0905/wechat-article-reader) — Claude Code 技能：无需接口令牌，让 Claude 阅读和搜索微信公众号文章。
+- [`wechat-radar`](https://github.com/cathyzhang0905/wechat-radar) — AI 公众号智能日报，从几十个公众号里筛出每天值得读的几篇文章。可以当智能体技能直接用（不用配 AI 密钥），也可以部署成每天定时推送的应用。
+- [`wechat-article-reader`](https://github.com/cathyzhang0905/wechat-article-reader) — 智能体技能（Claude Code、Codex、Cursor 都能用）：不用登录、不用装依赖，把微信公众号文章读成干净的 Markdown，还能连图片一起存进笔记。
 - [`lenny-podcast-transcript`](https://github.com/cathyzhang0905/lenny-podcast-transcript) — 播客自动转中文逐字稿，支持 Lenny's Podcast 和任意 YouTube 频道。
 - [`AI-text-transfer-to-picture`](https://github.com/cathyzhang0905/AI-text-transfer-to-picture) — 长文一键生成小红书 / 朋友圈卡片。
-- [`notion-pdf-skill`](https://github.com/cathyzhang0905/notion-pdf-skill) — Claude 技能：把 PDF 一步存进 Notion 知识库。
+- [`pdf-to-notion`](https://github.com/cathyzhang0905/pdf-to-notion) — 智能体技能和命令行工具：把 PDF 一步存进 Notion，每一页变成一张整宽图片，像幻灯片一样翻看，文字还能搜到。
 
 ### Skills / 方法论
 - [`product-company-analysis`](./skills/product-company-analysis) — 一个用于深度分析产品和公司的 Codex 技能，覆盖目标用户、痛点流程、替代方案、商业模式、分发、留存、护城河、风险和战略判断。它来自我每天看 AI 产品、Product Hunt 和创业公司的研究习惯。
@@ -46,11 +46,11 @@ Right now, I'm focused on two directions:
 - [`agent-cockpit`](https://github.com/cathyzhang0905/agent-cockpit) — An active oversight layer for Claude Code agents. It enforces plan-first execution, surfaces key decisions, and makes agent work easier to inspect.
 
 ### Personal information OS
-- [`wechat-radar`](https://github.com/cathyzhang0905/wechat-radar) — An AI-powered daily digest for WeChat official accounts.
-- [`wechat-article-reader`](https://github.com/cathyzhang0905/wechat-article-reader) — A Claude Code skill for reading and searching WeChat official account articles without API tokens.
+- [`wechat-radar`](https://github.com/cathyzhang0905/wechat-radar) — An AI-powered daily digest of the WeChat Official Accounts you follow. Use it as an agent skill (no AI API key needed) or run it as an app with scheduled push.
+- [`wechat-article-reader`](https://github.com/cathyzhang0905/wechat-article-reader) — An agent skill (Claude Code, Codex, Cursor) that reads WeChat Official Account articles as clean Markdown. No login, no token, no dependencies; can also save articles with images to your notes.
 - [`lenny-podcast-transcript`](https://github.com/cathyzhang0905/lenny-podcast-transcript) — Automated Chinese transcripts for Lenny's Podcast and YouTube channels.
 - [`AI-text-transfer-to-picture`](https://github.com/cathyzhang0905/AI-text-transfer-to-picture) — Turns long-form text into social media image cards.
-- [`notion-pdf-skill`](https://github.com/cathyzhang0905/notion-pdf-skill) — A Claude skill for saving PDFs into a Notion knowledge base.
+- [`pdf-to-notion`](https://github.com/cathyzhang0905/pdf-to-notion) — An agent skill and CLI that imports any PDF into Notion as full-width page images you scroll like a slide deck, with the text still searchable.
 
 ### Skills / frameworks
 - [`product-company-analysis`](./skills/product-company-analysis) — A Codex skill for deep product and company analysis: target users, painful workflows, substitutes, business model, distribution, retention, moat, risks, and strategic judgment. Built from my daily AI and product research practice.
