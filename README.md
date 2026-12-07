@@ -66,4 +66,4 @@ I'm studying products around vertical agents and agent-human collaboration: whic
 
 ---
 
-Senior PM @ DiDi · AI-native product builder · Based in China
+Ex DiDi senior PM · AI-native product builder · Based in China
