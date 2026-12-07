@@ -11,6 +11,7 @@
 
 ### 智能体协作与监督
 - [`agent-cockpit`](https://github.com/cathyzhang0905/agent-cockpit) — Claude Code 智能体的主动监督层：要求先计划再执行，暴露关键决策点，让智能体的思考和执行过程更可见。
+- [`claude-codex-live`](https://github.com/cathyzhang0905/claude-codex-live) — 让 Claude Code 把活派给 Codex，并在终端窗口里实时看过程。
 
 ### 个人信息操作系统
 - [`wechat-radar`](https://github.com/cathyzhang0905/wechat-radar) — AI 公众号智能日报，从几十个公众号里筛出每天值得读的几篇文章。可以当智能体技能直接用（不用配 AI 密钥），也可以部署成每天定时推送的应用。
@@ -44,6 +45,7 @@ Right now, I'm focused on two directions:
 
 ### Agent oversight and collaboration
 - [`agent-cockpit`](https://github.com/cathyzhang0905/agent-cockpit) — An active oversight layer for Claude Code agents. It enforces plan-first execution, surfaces key decisions, and makes agent work easier to inspect.
+- [`claude-codex-live`](https://github.com/cathyzhang0905/claude-codex-live) — Let Claude Code hand a task to Codex and watch every step live in a Terminal window.
 
 ### Personal information OS
 - [`wechat-radar`](https://github.com/cathyzhang0905/wechat-radar) — An AI-powered daily digest of the WeChat Official Accounts you follow. Use it as an agent skill (no AI API key needed) or run it as an app with scheduled push.
