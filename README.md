@@ -21,6 +21,7 @@
 - [`pdf-to-notion`](https://github.com/cathyzhang0905/pdf-to-notion) — 智能体技能和命令行工具：把 PDF 一步存进 Notion，每一页变成一张整宽图片，像幻灯片一样翻看，文字还能搜到。
 
 ### Skills / 方法论
+- [`mobbin-competitor-research`](https://github.com/cathyzhang0905/mobbin-competitor-research) — 用自己的 Mobbin 账号或已有截图做竞品 UI 调研。逐步对比交互流程，分析设计取舍，生成一份能从建议点回原图的 HTML 报告。
 - [`product-company-analysis`](./skills/product-company-analysis) — 一个用于深度分析产品和公司的 Codex 技能，覆盖目标用户、痛点流程、替代方案、商业模式、分发、留存、护城河、风险和战略判断。它来自我每天看 AI 产品、Product Hunt 和创业公司的研究习惯。
 
 ### 构建中的小工具
@@ -55,6 +56,7 @@ Right now, I'm focused on two directions:
 - [`pdf-to-notion`](https://github.com/cathyzhang0905/pdf-to-notion) — An agent skill and CLI that imports any PDF into Notion as full-width page images you scroll like a slide deck, with the text still searchable.
 
 ### Skills / frameworks
+- [`mobbin-competitor-research`](https://github.com/cathyzhang0905/mobbin-competitor-research) — Compare UI flows using your own Mobbin account or screenshots. The skill explains design trade-offs and links each recommendation to the original screens in an offline HTML report.
 - [`product-company-analysis`](./skills/product-company-analysis) — A Codex skill for deep product and company analysis: target users, painful workflows, substitutes, business model, distribution, retention, moat, risks, and strategic judgment. Built from my daily AI and product research practice.
 
 ### Builder side projects
